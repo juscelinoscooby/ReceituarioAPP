@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Cápsula (Corpo) -->
+    <path
+        android:fillColor="#1E90FF"
+        android:pathData="M34,44a20,20 0,0 1,40 0v20a20,20 0,0 1,-40 0z" />
+    <!-- Parte de Baixo da Cápsula (Diferenciação) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,54v10a20,20 0,0 0,40 0v-10z" />
+    <!-- Relógio Interno Minimalista -->
+    <path
+        android:fillColor="#228B22"
+        android:pathData="M54,54m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M54,50v4h3" />
+</vector>

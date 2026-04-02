@@ -1,0 +1,22 @@
+# Android Studio / IntelliJ IDEA
+*.iml
+.gradle
+.idea
+local.properties
+.DS_Store
+
+# Build artifacts
+build/
+app/build/
+
+# External native build
+.externalNativeBuild
+.cxx
+
+# Captures and logs
+captures/
+*.log
+
+# Other
+/local.properties
+.kotlin/
